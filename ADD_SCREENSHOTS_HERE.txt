@@ -1,0 +1,10 @@
+After running the program, save screenshots in this folder:
+1. Main menu
+2. Add student success
+3. Search student result
+4. Update student result
+5. Delete student result
+6. Report card
+7. Automated tests passing
+
+Do not submit this placeholder as proof of testing.
